@@ -1,0 +1,1 @@
+{"version":2,"defects":{"CalculadoraTest::testFallo":7},"times":{"CalculadoraTest::testSumar":0.004,"CalculadoraTest::testRestar":0,"CalculadoraTest::testMultiplicar":0,"CalculadoraTest::testDividir":0,"CalculadoraTest::testDividirPorCero":0.001,"CalculadoraTest::testFallo":0.012}}
